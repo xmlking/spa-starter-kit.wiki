@@ -1,5 +1,3 @@
-### Directory Structure
-
 Since a large AngularJS application has many modules and components it's best to structure it in a directory hierarchy.
  
 _Creating high-level divisions by functionality and lower-level divisions by component types._
